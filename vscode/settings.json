@@ -11,19 +11,20 @@
   "editor.fontSize": 12,
   "editor.renderLineHighlight": "none",
   "editor.renderWhitespace": "boundary",
-  "editor.minimap.enabled": false,
-  "editor.minimap.autohide": "mouseover",
 
   // ---- Editor: behavior ----
   "editor.multiCursorModifier": "ctrlCmd",
   "editor.cursorSmoothCaretAnimation": "on",
   "editor.wordWrap": "on",
   "editor.tabSize": 2,
-  "editor.suggest.showStatusBar": true,
+  "editor.minimap.enabled": false,
+  "editor.minimap.autohide": "mouseover",
+
+  // ---- Editor: suggestions ----
   "editor.quickSuggestions": {
     "other": "offWhenInlineCompletions",
     "comments": "off",
-    "strings": "off",
+    "strings": "off"
   },
   "editor.inlineSuggest.enabled": true,
 
@@ -32,7 +33,7 @@
   "editor.formatOnSave": true,
   "editor.formatOnPaste": true,
   "editor.codeActionsOnSave": {
-    "source.fixAll.eslint": "true",
+    "source.fixAll.eslint": "true"
   },
 
   // ---- Diff editor ----
@@ -40,34 +41,34 @@
 
   // ---- Language-specific overrides ----
   "[html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[css]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true,
+    "editor.formatOnSave": true
   },
   "[astro]": {
-    "editor.defaultFormatter": "astro-build.astro-vscode",
+    "editor.defaultFormatter": "astro-build.astro-vscode"
   },
   "[python]": {
-    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.defaultFormatter": "ms-python.black-formatter"
   },
   "[jinja-html]": {
     "editor.defaultFormatter": "vscode.html-language-features",
-    "editor.formatOnSave": true,
+    "editor.formatOnSave": true
   },
   "[markdown]": {
     "files.trimTrailingWhitespace": false,
     "editor.quickSuggestions": {
       "comments": "off",
       "strings": "off",
-      "other": "off",
+      "other": "off"
     },
     "editor.inlineSuggest.enabled": false,
-    "editor.suggestOnTriggerCharacters": false,
+    "editor.suggestOnTriggerCharacters": false
   },
 
   // ---- Files ----
@@ -75,15 +76,15 @@
   "files.autoSaveDelay": 1000,
   "files.trimTrailingWhitespace": true,
   "files.associations": {
-    "**/templates/**/*.html": "jinja-html",
-  },
-  "files.exclude": {
-    "**/__init__.py": true,
-    "**/__pycache__": true,
-    "**/.ruff_cache": true,
+    "**/templates/**/*.html": "jinja-html"
   },
 
   // ---- Explorer ----
+  "files.exclude": {
+    "**/__init__.py": true,
+    "**/__pycache__": true,
+    "**/.ruff_cache": true
+  },
   "explorer.fileNesting.patterns": {
     "*.ts": "${capture}.js",
     "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
@@ -96,7 +97,7 @@
     "*.sqlite3": "${capture}.${extname}-*",
     "*.db3": "${capture}.${extname}-*",
     "*.sdb": "${capture}.${extname}-*",
-    "*.s3db": "${capture}.${extname}-*",
+    "*.s3db": "${capture}.${extname}-*"
   },
 
   // ---- Git ----
@@ -120,7 +121,7 @@
 
   // ---- GitHub Copilot / Chat ----
   "github.copilot.enable": {
-    "*": true,
+    "*": false,
     "plaintext": false,
     "markdown": false,
     "scminput": false,
@@ -128,12 +129,13 @@
     "html": false,
     "python": true,
     "shellscript": true,
+    "jsonc": false
   },
-  "github.copilot.nextEditSuggestions.enabled": true,
+  "github.copilot.nextEditSuggestions.enabled": false,
   "github.copilot.nextEditSuggestions.eagerness": "medium",
   "chat.viewSessions.orientation": "stacked",
   "chat.sessionSync.enabled": true,
 
   // ---- Claude Code ----
-  "claudeCode.preferredLocation": "panel",
+  "claudeCode.preferredLocation": "panel"
 }
